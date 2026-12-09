@@ -4,26 +4,56 @@
 }
 
 body {
-    background-color: #f0f4f8;
+    background-color: #e9eff5;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    justify-content: space-between;
     align-items: center;
     min-height: 100vh;
     margin: 0;
 }
 
-.container {
-    background-color: white;
-    padding: 30px;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+.cabecalho {
     width: 100%;
-    max-width: 420px;
+    background-color: #002F52;
+    color: white;
+    text-align: center;
+    padding: 24px 16px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
 
-h1 {
+.cabecalho h1 {
+    margin: 0 0 6px 0;
+    font-size: 26px;
+}
+
+.cabecalho p {
+    margin: 0;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+.container {
+    background-color: white;
+    padding: 32px;
+    margin: 30px 16px;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 47, 82, 0.18);
+    width: 100%;
+    max-width: 450px;
+}
+
+.container h2 {
     color: #002F52;
     margin-top: 0;
+    margin-bottom: 6px;
+}
+
+.subtitulo {
+    color: #555;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 20px;
 }
 
 .campo {
@@ -35,18 +65,20 @@ h1 {
 label {
     font-weight: bold;
     margin-bottom: 6px;
-    color: #333;
+    color: #222;
 }
 
 input, textarea {
-    padding: 10px;
+    padding: 12px;
     border: 2px solid #ccc;
-    border-radius: 6px;
+    border-radius: 8px;
     font-size: 14px;
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 input:focus, textarea:focus {
     border-color: #002F52;
+    box-shadow: 0 0 6px rgba(0, 47, 82, 0.25);
     outline: none;
 }
 
@@ -59,30 +91,51 @@ input:focus, textarea:focus {
 
 button {
     width: 100%;
-    padding: 12px;
+    padding: 14px;
     background-color: #002F52;
     color: white;
     border: none;
-    border-radius: 6px;
+    border-radius: 8px;
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 47, 82, 0.25);
+    transition: background-color 0.2s, transform 0.1s;
 }
 
 button:hover {
     background-color: #004578;
 }
 
+button:active {
+    transform: scale(0.99);
+}
+
 .feedback {
     margin-top: 20px;
-    padding: 12px;
-    border-radius: 6px;
+    padding: 14px;
+    border-radius: 8px;
     background-color: #d4edda;
     color: #155724;
     font-weight: bold;
     text-align: center;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
 }
 
 .oculto {
     display: none;
+}
+
+.rodape {
+    width: 100%;
+    background-color: #002F52;
+    color: white;
+    text-align: center;
+    padding: 16px;
+    font-size: 14px;
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.rodape p {
+    margin: 0;
 }
